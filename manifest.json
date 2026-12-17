@@ -1,0 +1,27 @@
+{
+  "name": "センキョ｜役員選挙の準備から開票まで",
+  "short_name": "センキョ",
+  "description": "役職：会長・副会長・書記・会計など、定数。立候補者：名前・学年組・役職・推薦責任者・公約のひとこと。日程：告示・立候補のしめきり・選挙運動の期間・立会演説会・投票・開票（ひな形から日付を入れる）。演説順：くじ番号（seed）つきの公平な並べ",
+  "id": "/senkyo/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
